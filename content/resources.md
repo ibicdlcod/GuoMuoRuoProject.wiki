@@ -14,16 +14,16 @@ For each point of resources in Kancolle you need roughly 10 in WA2.
 | Tungsten   | Landing craft/AP shells/Specialized equipment |
 | Chromium   | Advanced engines                              |
 
-Stockpile limit: (Admiral level * 25000 each)
+Stockpile limit: (3600000 each)
 
 | Natural regeneration/minute                 | Oil  | Expl | Steel | Rub  | Al   | W    | Cr   |
 | ------------------------------------------- | ---- | ---- | ----- | ---- | ---- | ---- | ---- |
 | Base                                        | 10   | 10   | 10    | 2    | 5    | 5    | 2    |
-| Controlling 4+ Sea Zones                    | 12   | 12   | 12    | 3    | 7    | 6    | 3    |
-| Controlling 8+ Sea Zones                    | 14   | 14   | 14    | 5    | 9    | 8    | 4    |
-| Controlling 16+ Sea Zones                   | 16   | 16   | 16    | 7    | 12   | 10   | 6    |
-| Controlling 32+ Sea Zones                   | 20   | 20   | 20    | 10   | 15   | 12   | 8    |
-| Natural regeneration stops at/Admiral level | 2500 | 2500 | 2500  | 1500 | 2000 | 1500 | 1500 |
+| Controlling 4+ Sea Zones                    | 12   | 12   | 12    | 4    | 7    | 7    | 4    |
+| Controlling 8+ Sea Zones                    | 14   | 14   | 14    | 6    | 9    | 9    | 6    |
+| Controlling 16+ Sea Zones                   | 17   | 17   | 17    | 9    | 12   | 12   | 9    |
+| Controlling 32+ Sea Zones                   | 20   | 20   | 20    | 12   | 15   | 15   | 12   |
+| Natural regeneration stops at/Admiral level | 2500 | 2500 | 2500  | 1500 | 2000 | 2000 | 1500 |
 
 ## Special Resources
 
