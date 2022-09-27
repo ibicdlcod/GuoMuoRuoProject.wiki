@@ -1,12 +1,12 @@
 # WA2 Universe
-- [Philosophy](./philosophy)
+- [Philosophy](content/philosophy)
 
-- [Resources](./resources)
+- [Resources](content/resources)
 
   - Ordinary resources
   - Special resources
 
-- [Equipment](./equipment)
+- [Equipment](content/equipment)
 
   - Equipment type
   - Development
